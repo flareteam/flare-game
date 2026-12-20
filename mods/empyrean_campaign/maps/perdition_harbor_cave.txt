@@ -194,6 +194,13 @@ repeat=true
 script=scripts/maps/iron_labyrinth/notes_turn_in.txt
 tooltip=Excavation Journal
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/perdition_harbor.txt
+
 [npc]
 # Obelisk
 type=npc

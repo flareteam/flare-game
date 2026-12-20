@@ -692,6 +692,13 @@ requires_not_status=emp_martigan_finish
 requires_status=emp_martigan_init,emp_martigan_sword,emp_martigan_bow,emp_martigan_staff
 spawn=arzoz,30,40
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/oasis.txt
+
 [enemy]
 type=enemy
 location=28,9,24,7

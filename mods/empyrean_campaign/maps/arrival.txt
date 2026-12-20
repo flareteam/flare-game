@@ -207,6 +207,13 @@ location=10,27,1,1
 activate=on_load
 soundfx=soundfx/environment/raven_loop.ogg
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/perdition_harbor.txt
+
 [npc]
 type=npc
 location=19,18,1,1

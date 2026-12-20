@@ -488,7 +488,7 @@
     <property name="tooltip" value="Abandoned Mines"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/blackmire_mines.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="enemy">
   <object id="30" type="enemy" x="2880" y="384" width="1920" height="1536">
    <properties>

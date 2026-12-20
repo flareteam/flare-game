@@ -325,7 +325,7 @@
     <property name="tooltip" value="Perdition Harbor Cave"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/perdition_harbor.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="npc">
   <object id="5" type="npc" x="2400" y="768" width="96" height="96">
    <properties>

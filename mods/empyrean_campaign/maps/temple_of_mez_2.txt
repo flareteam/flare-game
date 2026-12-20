@@ -576,6 +576,13 @@ requires_not_item=1102
 requires_not_status=emp_main_bloodvial
 tooltip=Red Altar
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/temple_of_mez.txt
+
 [enemy]
 type=enemy
 location=40,8,12,4

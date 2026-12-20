@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.11.2" orientation="isometric" renderorder="right-down" width="84" height="84" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="86" nextobjectid="75">
+<map version="1.11" tiledversion="1.12.2" orientation="isometric" renderorder="right-down" width="84" height="84" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="86" nextobjectid="76">
  <editorsettings>
   <export target="../../mods/empyrean_campaign/maps/iron_labyrinth_chasm.txt" format="flare"/>
  </editorsettings>
@@ -679,6 +679,12 @@
     <property name="power" value="378"/>
     <property name="power_path" value="40,44"/>
     <property name="repeat" value="true"/>
+   </properties>
+  </object>
+  <object id="75" name="Update world map" type="event" x="0" y="0" width="96" height="96">
+   <properties>
+    <property name="activate" value="on_load"/>
+    <property name="script" value="scripts/world_map/maps/iron_labyrinth.txt"/>
    </properties>
   </object>
  </objectgroup>

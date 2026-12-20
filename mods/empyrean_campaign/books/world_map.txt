@@ -1,0 +1,756 @@
+pos=0,0,800,600
+align=center
+soundfx_open=soundfx/inventory/inventory_page.ogg
+soundfx_close=soundfx/inventory/inventory_book.ogg
+
+close=672,50
+background=images/menus/book2.png
+
+[event_open]
+unset_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[event_close]
+unset_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[image]
+image=images/books/world_map.png
+image_pos=120,60
+
+[button]
+button_pos=676,508
+button_image=images/menus/buttons/right.png
+script=scripts/world_map/toggle_labels.txt
+
+[text]
+text=Showing: All Locations
+text_pos=368,520,300,right
+# text_font=255,255,255,font_small
+text_font=60,46,38,font_small
+# text_shadow=true
+requires_not_status=emp_world_map_labels_none,emp_world_map_labels_current
+
+[text]
+text=Showing: Current Location
+text_pos=368,520,300,right
+text_font=60,46,38,font_small
+# text_shadow=true
+requires_status=emp_world_map_labels_current
+
+[text]
+text=Showing: No Locations
+text_pos=368,520,300,right
+text_font=60,46,38,font_small
+# text_shadow=true
+requires_status=emp_world_map_labels_none
+
+###########
+# Region 1
+###########
+[text]
+text=Perdition Harbor
+text_pos=166,148,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_perdition_harbor
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Perdition Harbor
+text_pos=166,148,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_perdition_harbor
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Book of the Dead
+text_pos=165,190,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_book_of_the_dead
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Book of the Dead
+text_pos=165,190,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_book_of_the_dead
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Salted Field
+text_pos=248,167,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_salted_field
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Salted Field
+text_pos=248,167,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_salted_field
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Perdition Mines
+text_pos=297,124,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_perdition_mines
+requires_not_status=emp_map_current_perdition_mines
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Perdition Mines
+text_pos=297,124,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_perdition_mines
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Stonewood
+text_pos=350,150,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_stonewood
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Stonewood
+text_pos=350,150,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_stonewood
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Goblin Camp
+text_pos=330,188,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_goblin_camp
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Goblin Camp
+text_pos=330,188,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_goblin_camp
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Goblin Cave
+text_pos=260,213,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_goblin_cave
+requires_not_status=emp_map_current_goblin_cave
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Goblin Cave
+text_pos=260,213,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_goblin_cave
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Merrimead Swamp
+text_pos=385,215,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_merrimead_swamp
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Merrimead Swamp
+text_pos=385,215,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_merrimead_swamp
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Lochport Cemetery
+text_pos=396,254,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_lochport_cemetery
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Lochport Cemetery
+text_pos=396,254,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_lochport_cemetery
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Family Crypt
+text_pos=438,236,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_family_crypt
+requires_not_status=emp_map_current_family_crypt
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Family Crypt
+text_pos=438,236,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_family_crypt
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Lochport
+text_pos=471,278,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_lochport
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Lochport
+text_pos=471,278,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_lochport
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=St. Maria
+text_pos=420,316,300,left
+# text_font=200,200,240,font_small
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_st_maria
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=St. Maria
+text_pos=420,316,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_st_maria
+requires_not_status=emp_world_map_labels_none
+
+
+###########
+# Region 2
+###########
+[text]
+text=Lake Kuuma
+text_pos=602,211,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_lake_kuuma
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Lake Kuuma
+text_pos=602,211,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_lake_kuuma
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Fort Amir
+text_pos=652,193,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_fort_amir
+requires_not_status=emp_map_current_fort_amir
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Fort Amir
+text_pos=652,193,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_fort_amir
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Blackmire Mines
+text_pos=573,234,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_blackmire_mines
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Blackmire Mines
+text_pos=573,234,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_blackmire_mines
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Abandoned Mines
+text_pos=479,187,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_abandoned_mines
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Abandoned Mines
+text_pos=479,187,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_abandoned_mines
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Grot Lagoon
+text_pos=575,169,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_grot_lagoon
+requires_not_status=emp_map_current_grot_lagoon
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Grot Lagoon
+text_pos=575,169,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_grot_lagoon
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=The Breach
+text_pos=460,160,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_the_breach
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=The Breach
+text_pos=460,160,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_the_breach
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Stormrock Pass
+text_pos=575,149,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_stormrock_pass
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Stormrock Pass
+text_pos=575,149,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_stormrock_pass
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Stormrock Ruins
+text_pos=602,131,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_stormrock_ruins
+requires_not_status=emp_map_current_stormrock_ruins
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Stormrock Ruins
+text_pos=602,131,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_stormrock_ruins
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Antlion Nest
+text_pos=456,138,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_antlion_nest
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Antlion Nest
+text_pos=456,138,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_antlion_nest
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Temple of Mez
+text_pos=476,105,300,left
+# text_font=200,200,240,font_small
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_temple_of_mez
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Temple of Mez
+text_pos=476,105,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_temple_of_mez
+requires_not_status=emp_world_map_labels_none
+
+
+###########
+# Region 3
+###########
+[text]
+text=Nazia Highlands
+text_pos=575,344,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_nazia_highlands
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Nazia Highlands
+text_pos=575,344,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_nazia_highlands
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Nazia Mines
+text_pos=538,318,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_nazia_mines
+requires_not_status=emp_map_current_nazia_mines
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Nazia Mines
+text_pos=538,318,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_nazia_mines
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Nazia Underground
+text_pos=560,379,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_nazia_underground
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Nazia Underground
+text_pos=560,379,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_nazia_underground
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Southern Ridge
+text_pos=518,446,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_southern_ridge
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Southern Ridge
+text_pos=518,446,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_southern_ridge
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Mog Caverns
+text_pos=557,418,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_mog_caverns
+requires_not_status=emp_map_current_mog_caverns
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Mog Caverns
+text_pos=557,418,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_mog_caverns
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Black Oak Farm
+text_pos=416,415,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_black_oak_farm
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Black Oak Farm
+text_pos=416,415,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_black_oak_farm
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Dilapidated Sewers
+text_pos=374,376,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_dilapidated_sewers
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Dilapidated Sewers
+text_pos=374,376,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_dilapidated_sewers
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Fort Nasu
+text_pos=398,352,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_fort_nasu
+requires_not_status=emp_map_current_fort_nasu
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Fort Nasu
+text_pos=398,352,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_fort_nasu
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Black Oak City
+text_pos=315,399,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_black_oak_city
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Black Oak City
+text_pos=315,399,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_black_oak_city
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Wizard's Tower
+text_pos=360,436,300,left
+# text_font=200,200,240,font_small
+text_font=205,240,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_wizards_tower
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Wizard's Tower
+text_pos=360,436,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_wizards_tower
+requires_not_status=emp_world_map_labels_none
+
+
+###########
+# Region 4
+###########
+[text]
+text=Underworld
+text_pos=185,401,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_not_status=emp_map_current_underworld
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Underworld
+text_pos=185,401,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_underworld
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Torture Chambers
+text_pos=126,376,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_torture_chambers
+requires_not_status=emp_map_current_torture_chambers
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Torture Chambers
+text_pos=126,376,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_torture_chambers
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Underworld Catacombs
+text_pos=104,420,300,left
+text_font=205,240,255,font_small
+text_shadow=true
+requires_status=emp_map_underworld_catacombs
+requires_not_status=emp_map_current_underworld_catacombs
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Underworld Catacombs
+text_pos=104,420,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_underworld_catacombs
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Underworld Mines
+text_pos=152,440,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_underworld_mines
+requires_not_status=emp_map_current_underworld_mines
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Underworld Mines
+text_pos=152,440,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_underworld_mines
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Oasis
+text_pos=184,463,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_oasis
+requires_not_status=emp_map_current_oasis
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Oasis
+text_pos=184,463,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_oasis
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Underworld Stronghold
+text_pos=263,463,300,left
+# text_font=200,200,240,font_small
+text_font=205,240,255,font_small
+text_shadow=true
+requires_status=emp_map_underworld_stronghold
+requires_not_status=emp_map_current_underworld_stronghold
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Underworld Stronghold
+text_pos=263,463,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_underworld_stronghold
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Halls of Infinity
+text_pos=225,484,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_halls_of_infinity
+requires_not_status=emp_map_current_halls_of_infinity
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Halls of Infinity
+text_pos=225,484,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_halls_of_infinity
+requires_not_status=emp_world_map_labels_none
+
+
+[text]
+text=Iron Labyrinth
+text_pos=165,104,300,left
+text_font=255,255,255,font_small
+text_shadow=true
+requires_status=emp_map_iron_labyrinth
+requires_not_status=emp_map_current_iron_labyrinth
+requires_not_status=emp_world_map_labels_current,emp_world_map_labels_none
+
+[text]
+text=Iron Labyrinth
+text_pos=165,104,300,left
+text_font=255,191,0,font_small
+text_shadow=true
+requires_status=emp_map_current_iron_labyrinth
+requires_not_status=emp_world_map_labels_none
+

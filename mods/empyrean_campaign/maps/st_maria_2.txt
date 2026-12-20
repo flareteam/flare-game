@@ -602,6 +602,13 @@ repeat=false
 soundfx=soundfx/wood_open.ogg
 tooltip=Crate
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/st_maria.txt
+
 [enemy]
 type=enemy
 location=31,27,4,4

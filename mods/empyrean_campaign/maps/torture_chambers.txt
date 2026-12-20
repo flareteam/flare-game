@@ -1337,6 +1337,13 @@ mapmod=object,32,72,164
 repeat=false
 requires_status=emp_torture_notes
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/torture_chambers.txt
+
 [enemy]
 type=enemy
 location=80,15,4,3

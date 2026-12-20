@@ -300,6 +300,13 @@ hotspot=location
 intermap=maps/perdition_mines.txt,52,18
 tooltip=Perdition Mines
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/salted_field.txt
+
 [enemy]
 type=enemy
 location=6,53,14,4

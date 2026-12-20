@@ -796,7 +796,7 @@
     <property name="requires_status" value="emp_mez_chest2"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/temple_of_mez.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="8" name="enemy">
   <object id="10" type="enemy" x="4416" y="2784" width="1728" height="960">
    <properties>

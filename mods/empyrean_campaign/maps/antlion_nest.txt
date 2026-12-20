@@ -390,6 +390,13 @@ hotspot=location
 intermap=maps/temple_of_mez_1.txt,76,34
 tooltip=Temple of Mez: Basement
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/antlion_nest.txt
+
 [enemy]
 type=enemy
 location=50,55,8,9

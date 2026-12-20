@@ -1061,6 +1061,13 @@ hotspot=location
 intermap=maps/stormrock_ruins.txt,48,97
 tooltip=Stormrock Ruins
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/stormrock_pass.txt
+
 [enemy]
 type=enemy
 location=41,90,7,7

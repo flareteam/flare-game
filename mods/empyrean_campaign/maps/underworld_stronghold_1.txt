@@ -864,6 +864,13 @@ set_status=emp_stronghold1_door
 soundfx=soundfx/door_open.ogg
 tooltip=Locked Door
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/underworld_stronghold.txt
+
 [enemy]
 type=enemy
 location=65,26,1,1

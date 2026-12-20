@@ -697,6 +697,13 @@ power=378
 power_path=40,44
 repeat=true
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/iron_labyrinth.txt
+
 [enemy]
 # Razu
 type=enemy

@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.11.2" orientation="isometric" renderorder="right-down" width="40" height="40" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="5" nextobjectid="28">
+<map version="1.11" tiledversion="1.12.2" orientation="isometric" renderorder="right-down" width="40" height="40" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="5" nextobjectid="29">
+ <editorsettings>
+  <export target="../../mods/empyrean_campaign/maps/hyperspace.txt" format="flare"/>
+ </editorsettings>
  <properties>
   <property name="hero_pos" value="12,12"/>
   <property name="music" value="music/safe_room_theme.ogg"/>
@@ -374,6 +377,12 @@
     <property name="hotspot" value="location"/>
     <property name="repeat" value="true"/>
     <property name="tooltip" value="Cutscenes"/>
+   </properties>
+  </object>
+  <object id="28" name="Update world map" type="event" x="0" y="0" width="96" height="96">
+   <properties>
+    <property name="activate" value="on_load"/>
+    <property name="script" value="scripts/world_map/unset_markers.txt"/>
    </properties>
   </object>
  </objectgroup>

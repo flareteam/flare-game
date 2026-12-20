@@ -606,6 +606,13 @@ location=7,65,1,1
 activate=on_load
 soundfx=soundfx/environment/cave_droplets_loop.ogg
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/mog_caverns.txt
+
 [enemy]
 type=enemy
 location=16,29,1,1

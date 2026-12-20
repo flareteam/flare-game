@@ -425,6 +425,13 @@ repeat=false
 soundfx=soundfx/wood_open.ogg
 tooltip=Treasure Chest
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/nazia_underground.txt
+
 [enemy]
 type=enemy
 location=66,28,12,20

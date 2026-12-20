@@ -785,6 +785,13 @@ mapmod=object,74,74,748
 requires_not_status=emp_mez_respawn
 requires_status=emp_mez_chest2
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/temple_of_mez.txt
+
 [enemy]
 type=enemy
 location=46,29,18,10

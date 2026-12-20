@@ -519,6 +519,13 @@ repeat=true
 requires_not_status=emp_main_gravebloom
 requires_status=emp_main_init,emp_seagate_defeated
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/st_maria.txt
+
 [enemy]
 type=enemy
 location=6,5,1,1

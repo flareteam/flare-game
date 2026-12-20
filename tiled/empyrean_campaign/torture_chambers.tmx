@@ -1253,7 +1253,7 @@
     <property name="requires_status" value="emp_torture_notes"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/torture_chambers.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="enemy">
   <object id="52" type="enemy" x="7680" y="1440" width="384" height="288">
    <properties>

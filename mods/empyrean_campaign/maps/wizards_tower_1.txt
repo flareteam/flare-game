@@ -622,6 +622,13 @@ intermap=maps/wizards_tower_2.txt,9,68
 soundfx=soundfx/environment/stairs.ogg,0,0
 tooltip=Wizard's Tower: Research Chambers
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/wizards_tower.txt
+
 [enemy]
 type=enemy
 location=28,66,9,4

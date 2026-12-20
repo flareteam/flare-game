@@ -708,6 +708,13 @@ repeat=false
 soundfx=soundfx/wood_open.ogg
 tooltip=Treasure Chest
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/halls_of_infinity.txt
+
 [enemy]
 type=enemy
 location=59,14,1,1

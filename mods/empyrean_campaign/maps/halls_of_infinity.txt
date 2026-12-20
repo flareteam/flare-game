@@ -519,6 +519,13 @@ activate=on_load
 requires_not_status=emp_abasi_3
 set_status=emp_abasi_3
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/halls_of_infinity.txt
+
 [npc]
 type=npc
 location=11,11,1,1

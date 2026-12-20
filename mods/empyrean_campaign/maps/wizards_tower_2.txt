@@ -566,6 +566,13 @@ mapmod=background,27,54,265
 repeat=false
 requires_status=emp_main_underworld
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/wizards_tower.txt
+
 [enemy]
 type=enemy
 location=68,88,1,1

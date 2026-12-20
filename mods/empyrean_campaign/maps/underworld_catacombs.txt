@@ -564,6 +564,13 @@ hotspot=location
 intermap=maps/underworld_mines.txt,31,63
 tooltip=Underworld Mines
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/underworld_catacombs.txt
+
 [enemy]
 type=enemy
 location=34,84,1,1

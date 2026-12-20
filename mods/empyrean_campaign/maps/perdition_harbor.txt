@@ -335,6 +335,13 @@ hotspot=location
 intermap=maps/perdition_harbor_cave.txt
 tooltip=Perdition Harbor Cave
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/perdition_harbor.txt
+
 [npc]
 type=npc
 location=25,8,1,1

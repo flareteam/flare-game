@@ -817,6 +817,13 @@ intermap=maps/torture_chambers.txt,97,8
 soundfx=soundfx/environment/stairs.ogg,0,0
 tooltip=Torture Chambers
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/underworld.txt
+
 [enemy]
 type=enemy
 location=49,46,5,6

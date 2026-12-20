@@ -442,6 +442,13 @@ requires_not_status=emp_stormrock_key;emp_stormrock_door
 requires_status=emp_stormrock_search
 set_status=emp_stormrock_sparkle
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/goblin_camp.txt
+
 [enemy]
 type=enemy
 location=2,22,5,8

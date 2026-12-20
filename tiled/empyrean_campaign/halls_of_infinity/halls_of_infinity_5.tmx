@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.11.2" orientation="isometric" renderorder="right-down" width="70" height="100" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="7" nextobjectid="39">
+<map version="1.11" tiledversion="1.12.2" orientation="isometric" renderorder="right-down" width="70" height="100" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="7" nextobjectid="40">
  <properties>
   <property name="hero_pos" value="63,5"/>
   <property name="music" value="music/dungeon_theme.ogg"/>
@@ -456,6 +456,12 @@
     <property name="repeat" value="false"/>
     <property name="soundfx" value="soundfx/wood_open.ogg"/>
     <property name="tooltip" value="Treasure Chest"/>
+   </properties>
+  </object>
+  <object id="39" name="Update world map" type="event" x="0" y="0" width="96" height="96">
+   <properties>
+    <property name="activate" value="on_load"/>
+    <property name="script" value="scripts/world_map/maps/halls_of_infinity.txt"/>
    </properties>
   </object>
  </objectgroup>

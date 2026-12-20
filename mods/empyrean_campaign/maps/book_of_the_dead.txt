@@ -366,3 +366,10 @@ requires_not_item=1101
 requires_status=emp_main_init
 tooltip=Book of the Dead
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/book_of_the_dead.txt
+

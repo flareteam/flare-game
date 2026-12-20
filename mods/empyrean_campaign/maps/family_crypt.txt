@@ -376,6 +376,13 @@ location=0,0,1,1
 activate=on_load
 soundfx=soundfx/environment/cave_wind_loop.ogg
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/family_crypt.txt
+
 [enemy]
 type=enemy
 location=12,34,1,1

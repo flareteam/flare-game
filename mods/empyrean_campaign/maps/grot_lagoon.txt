@@ -919,6 +919,13 @@ location=64,47,1,1
 activate=on_load
 soundfx=soundfx/environment/river_loop.ogg
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/grot_lagoon.txt
+
 [enemy]
 type=enemy
 location=65,51,10,15

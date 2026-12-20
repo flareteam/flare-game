@@ -1,8 +1,8 @@
 [header]
 width=60
 height=82
-tilewidth=64
-tileheight=32
+tilewidth=192
+tileheight=96
 orientation=isometric
 background_color=0,0,0,255
 hero_pos=28,76
@@ -11,14 +11,14 @@ tileset=tilesetdefs/tileset_dungeon.txt
 title=Halls of Infinity
 
 [tilesets]
-tileset=../../../../tiled/dungeon/tiled_collision.png,64,32,0,0
-tileset=../../../../tiled/dungeon/tiled_dungeon.png,64,128,0,0
-tileset=../../../../tiled/dungeon/set_rules.png,64,32,0,0
-tileset=../../../../tiled/dungeon/tiled_dungeon_2x2.png,128,64,0,16
-tileset=../../../../tiled/dungeon/door_left.png,64,128,-16,-8
-tileset=../../../../tiled/dungeon/door_right.png,64,128,16,-8
-tileset=../../../../tiled/dungeon/stairs.png,256,256,0,48
-tileset=../../../../tiled/common/boss_chest.png,64,64,0,0
+tileset=../../../../tiled/tilesheets/tiled_collision.png,192,96,0,0
+tileset=../../../../tiled/tilesheets/dungeon.png,192,384,0,0
+tileset=../../../../tiled/tilesheets/tiled_set_rules.png,192,96,0,0
+tileset=../../../../tiled/tilesheets/dungeon_2x2.png,384,192,0,48
+tileset=../../../../tiled/tilesheets/dungeon_door_left.png,192,384,-48,-24
+tileset=../../../../tiled/tilesheets/dungeon_door_right.png,192,384,48,-24
+tileset=../../../../tiled/tilesheets/dungeon_stairs.png,768,768,0,144
+tileset=../../../../tiled/tilesheets/boss_chest.png,192,192,0,0
 
 [layer]
 type=background
@@ -338,6 +338,13 @@ mapmod=object,50,13,289
 repeat=false
 soundfx=soundfx/wood_open.ogg
 tooltip=Treasure Chest
+
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/halls_of_infinity.txt
 
 [enemy]
 type=enemy

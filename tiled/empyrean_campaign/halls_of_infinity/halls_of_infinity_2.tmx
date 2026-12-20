@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.11" tiledversion="1.11.2" orientation="isometric" renderorder="right-down" width="28" height="129" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="7" nextobjectid="44">
+<map version="1.11" tiledversion="1.12.2" orientation="isometric" renderorder="right-down" width="28" height="129" tilewidth="192" tileheight="96" infinite="0" backgroundcolor="#000000" nextlayerid="7" nextobjectid="45">
  <properties>
   <property name="hero_pos" value="15,124"/>
   <property name="music" value="music/dungeon_theme.ogg"/>
@@ -475,6 +475,12 @@
    <properties>
     <property name="activate" value="on_load"/>
     <property name="soundfx" value="soundfx/environment/open_fire_loop.ogg"/>
+   </properties>
+  </object>
+  <object id="44" name="Update world map" type="event" x="0" y="0" width="96" height="96">
+   <properties>
+    <property name="activate" value="on_load"/>
+    <property name="script" value="scripts/world_map/maps/halls_of_infinity.txt"/>
    </properties>
   </object>
  </objectgroup>

@@ -1195,6 +1195,13 @@ requires_item=1009
 requires_not_status=emp_fig_1
 set_status=emp_fig_1
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/lake_kuuma.txt
+
 [enemy]
 type=enemy
 location=39,27,5,6

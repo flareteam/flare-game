@@ -387,3 +387,10 @@ hotspot=location
 repeat=true
 tooltip=Cutscenes
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/unset_markers.txt
+

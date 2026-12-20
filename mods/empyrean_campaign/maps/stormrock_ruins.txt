@@ -706,6 +706,13 @@ requires_not_status=emp_stormrock_key
 requires_status=emp_stormrock_door
 spawn=antlion_burster_lvl6,43,75
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/stormrock_ruins.txt
+
 [enemy]
 type=enemy
 location=62,72,4,10

@@ -590,6 +590,13 @@ activate=on_load
 requires_status=emp_amir_finish
 unset_status=emp_amir_bookcase
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/fort_amir.txt
+
 [enemy]
 type=enemy
 location=2,32,20,34

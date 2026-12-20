@@ -1054,7 +1054,7 @@
     <property name="tooltip" value="Stormrock Ruins"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/stormrock_pass.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="8" name="enemy">
   <object id="8" type="enemy" x="3936" y="8640" width="672" height="672">
    <properties>

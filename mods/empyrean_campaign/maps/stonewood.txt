@@ -524,6 +524,13 @@ activate=on_load
 mapmod=background,59,45,265
 requires_status=emp_waypoint_1
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/stonewood.txt
+
 [enemy]
 type=enemy
 location=14,23,5,5

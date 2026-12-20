@@ -435,6 +435,13 @@ location=23,23,1,1
 activate=on_load
 soundfx=soundfx/environment/open_fire_loop.ogg
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/st_maria.txt
+
 [enemy]
 type=enemy
 location=37,50,1,1

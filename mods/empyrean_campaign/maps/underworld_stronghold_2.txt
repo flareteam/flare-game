@@ -1689,6 +1689,13 @@ power=268
 power_path=13,20
 repeat=true
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/underworld_stronghold.txt
+
 [enemy]
 type=enemy
 location=42,18,20,12

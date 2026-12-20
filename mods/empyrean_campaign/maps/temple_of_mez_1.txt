@@ -489,6 +489,13 @@ intermap=maps/temple_of_mez_2.txt,70,10
 soundfx=soundfx/environment/stairs.ogg,0,0
 tooltip=Temple of Mez: Main Hall
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/temple_of_mez.txt
+
 [enemy]
 type=enemy
 location=63,28,1,1

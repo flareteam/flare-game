@@ -277,7 +277,7 @@
     <property name="tooltip" value="Crate"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/goblin_cave.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="enemy">
   <object id="4" type="enemy" x="384" y="3456" width="480" height="576">
    <properties>

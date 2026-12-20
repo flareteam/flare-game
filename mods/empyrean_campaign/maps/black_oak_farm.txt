@@ -576,6 +576,13 @@ repeat=false
 soundfx=soundfx/wood_open.ogg
 tooltip=Supplies
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/black_oak_farm.txt
+
 [enemy]
 type=enemy
 location=69,81,1,1

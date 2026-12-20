@@ -281,6 +281,13 @@ location=69,24,1,1
 activate=on_load
 soundfx=soundfx/environment/forest_owl_loop.ogg
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/perdition_harbor.txt
+
 [enemy]
 type=enemy
 location=4,21,1,1

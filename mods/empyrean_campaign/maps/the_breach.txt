@@ -528,6 +528,13 @@ hotspot=location
 intermap=maps/antlion_nest.txt,76,66
 tooltip=Antlion Nest
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/the_breach.txt
+
 [enemy]
 type=enemy
 location=46,80,1,1

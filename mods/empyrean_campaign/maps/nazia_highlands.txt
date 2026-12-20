@@ -382,6 +382,13 @@ intermap=maps/nazia_mines.txt,33,57
 repeat=false
 tooltip=Nazia Mines
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/nazia_highlands.txt
+
 [enemy]
 type=enemy
 location=34,7,24,25

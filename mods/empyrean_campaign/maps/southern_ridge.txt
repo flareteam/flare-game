@@ -400,6 +400,13 @@ hotspot=location
 intermap=maps/mog_caverns.txt,56,66
 tooltip=Mog Caverns
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/southern_ridge.txt
+
 [enemy]
 type=enemy
 location=38,59,18,12

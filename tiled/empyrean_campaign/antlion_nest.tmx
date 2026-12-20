@@ -383,7 +383,7 @@
     <property name="tooltip" value="Temple of Mez: Basement"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/antlion_nest.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="enemy">
   <object id="1" type="enemy" x="4800" y="5280" width="768" height="864">
    <properties>

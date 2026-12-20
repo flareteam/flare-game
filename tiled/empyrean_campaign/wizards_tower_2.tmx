@@ -558,7 +558,7 @@
     <property name="requires_status" value="emp_main_underworld"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/wizards_tower.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="enemy">
   <object id="12" type="enemy" x="6528" y="8448" width="96" height="96">
    <properties>

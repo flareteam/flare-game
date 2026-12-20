@@ -439,6 +439,13 @@ location=64,9,1,1
 activate=on_load
 soundfx=soundfx/environment/open_fire_loop.ogg
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/nazia_mines.txt
+
 [enemy]
 type=enemy
 location=31,3,4,10

@@ -304,7 +304,7 @@
     <property name="tooltip" value="Perdition Mines"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/salted_field.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="enemy">
   <object id="6" type="enemy" x="576" y="5088" width="1344" height="384">
    <properties>

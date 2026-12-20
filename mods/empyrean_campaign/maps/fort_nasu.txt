@@ -1164,6 +1164,13 @@ activate=on_load
 requires_not_status=emp_nasu_door5
 unset_status=emp_nasu_s16_on,emp_nasu_s16_off,emp_nasu_s17_on,emp_nasu_s17_off
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/fort_nasu.txt
+
 [enemy]
 type=enemy
 location=59,64,13,4

@@ -512,6 +512,13 @@ hotspot=location
 intermap=maps/abandoned_mines.txt,76,71
 tooltip=Abandoned Mines
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/blackmire_mines.txt
+
 [enemy]
 type=enemy
 location=30,4,20,16

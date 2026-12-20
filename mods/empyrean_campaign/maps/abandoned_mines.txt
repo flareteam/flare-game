@@ -532,6 +532,13 @@ hotspot=location
 intermap=maps/grot_lagoon.txt,90,62
 tooltip=Grot Lagoon
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/abandoned_mines.txt
+
 [enemy]
 type=enemy
 location=54,62,6,12

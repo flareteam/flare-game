@@ -679,6 +679,13 @@ mapmod=background,45,41,60;background,46,41,61
 repeat=false
 requires_status=emp_metzger_defeated
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/wizards_tower.txt
+
 [enemy]
 # Metzger (respawn)
 type=enemy

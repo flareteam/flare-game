@@ -575,6 +575,13 @@ repeat=false
 soundfx=soundfx/door_open.ogg,0,0
 tooltip=Fort Nasu
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/dilapidated_sewers.txt
+
 [enemy]
 type=enemy
 location=72,6,4,4

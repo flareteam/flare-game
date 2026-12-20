@@ -601,6 +601,13 @@ hotspot=location
 intermap=maps/wizards_tower_1.txt,35,48
 tooltip=Wizard's Tower: Entrance Hall
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/black_oak_city.txt
+
 [enemy]
 type=enemy
 location=74,45,8,13

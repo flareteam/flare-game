@@ -450,6 +450,13 @@ activate=on_load
 requires_status=emp_lezaith_respawn
 unset_status=emp_lezaith_defeated,emp_pit_chest
 
+[event]
+# Update world map
+type=event
+location=0,0,1,1
+activate=on_load
+script=scripts/world_map/maps/underworld_stronghold.txt
+
 [enemy]
 type=enemy
 location=7,21,1,1

@@ -1113,7 +1113,7 @@
     <property name="unset_status" value="emp_nasu_s16_on,emp_nasu_s16_off,emp_nasu_s17_on,emp_nasu_s17_off"/>
    </properties>
   </object>
- </objectgroup>
+ <object id="9999" name="Update world map" type="event" x="0" y="0" width="96" height="96"><properties><property name="activate" value="on_load" type="string"/><property name="script" value="scripts/world_map/maps/fort_nasu.txt" type="string"/></properties></object></objectgroup>
  <objectgroup id="5" name="enemy">
   <object id="63" type="enemy" x="5664" y="6144" width="1248" height="384">
    <properties>
